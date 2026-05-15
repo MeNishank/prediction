@@ -1,0 +1,102 @@
+{
+  "categorical_cols": [
+    "gender",
+    "caste",
+    "school_type",
+    "socioeconomic_status"
+  ],
+  "raw_numeric_cols": [
+    "age",
+    "parent_education_level",
+    "10th_percentage",
+    "12th_percentage",
+    "study_hours_per_day",
+    "coaching_attended",
+    "mock1_score",
+    "mock2_score",
+    "mock3_score",
+    "avg_mock_score",
+    "attendance_percentage",
+    "extracurricular_count"
+  ],
+  "engineered_numeric_cols": [
+    "age",
+    "parent_education_level",
+    "10th_percentage",
+    "12th_percentage",
+    "study_hours_per_day",
+    "coaching_attended",
+    "mock1_score",
+    "mock2_score",
+    "mock3_score",
+    "avg_mock_score",
+    "attendance_percentage",
+    "extracurricular_count",
+    "mock_improvement",
+    "mock_consistency",
+    "mock_max",
+    "mock_min",
+    "academic_avg",
+    "academic_progress",
+    "study_x_attendance",
+    "mock_x_attendance"
+  ],
+  "int_fields": [
+    "age",
+    "parent_education_level",
+    "coaching_attended",
+    "extracurricular_count"
+  ],
+  "categorical_choices": {
+    "gender": [
+      "Female",
+      "Male",
+      "Other"
+    ],
+    "caste": [
+      "General",
+      "OBC",
+      "Other",
+      "SC",
+      "ST"
+    ],
+    "school_type": [
+      "Private",
+      "Public"
+    ],
+    "socioeconomic_status": [
+      "High",
+      "Low",
+      "Medium"
+    ]
+  },
+  "metrics": {
+    "R2": 0.5950202199249031,
+    "MAE": 15.010714879477833,
+    "RMSE": 18.580655153402983,
+    "baseline_R2": 0.5848,
+    "baseline_MAE": 15.17
+  },
+  "individual_models": {
+    "ElasticNet+Poly": {
+      "R2": 0.5935274753578863,
+      "MAE": 15.018981819314744,
+      "RMSE": 18.61486755325039
+    },
+    "Ridge": {
+      "R2": 0.5920565963407578,
+      "MAE": 15.11473500353911,
+      "RMSE": 18.64851742050842
+    },
+    "HistGB": {
+      "R2": 0.5757298413923314,
+      "MAE": 15.2842463423074,
+      "RMSE": 19.018032981633414
+    },
+    "RandomForest": {
+      "R2": 0.5810181332354107,
+      "MAE": 15.300393213060891,
+      "RMSE": 18.899136717653647
+    }
+  }
+}
